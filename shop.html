@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Jaxon Fashion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Jaxon Fashion</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- SHOP HEADER -->
+  <section class="shop-header">
+    <h1>Shop All Fashion</h1>
+    <p>Clothing, Sneakers, Jewelry & Accessories</p>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <button class="category-btn active">All</button>
+    <button class="category-btn">Clothing</button>
+    <button class="category-btn">Sneakers</button>
+    <button class="category-btn">Jewelry</button>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <div class="products-grid">
+
+      <!-- SATIN SKIRT -->
+      <div class="product-card" data-category="clothing">
+        <a href="product.html?id=satin-skirt">
+          <img src="images/satin bias maxi skirt in blac.jpg" alt="Satin Skirt">
+        </a>
+        <h3>Satin Bias Maxi Skirt (Black)</h3>
+        <p>UGX 150,000</p>
+        <button onclick="addToCart(
+          'Satin Bias Maxi Skirt (Black)',
+          150000,
+          'images/satin bias maxi skirt in blac.jpg'
+        )">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- GOLD CHAIN -->
+      <div class="product-card" data-category="jewelry">
+        <a href="product.html?id=gold-chain">
+          <img src="images/OIP.jpg" alt="Gold Chain">
+        </a>
+        <h3>Gold Chain</h3>
+        <p>UGX 150,000</p>
+        <button onclick="addToCart(
+          'Gold Chain',
+          150000,
+          'images/OIP.jpg'
+        )">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- AIR JORDAN -->
+      <div class="product-card" data-category="sneakers">
+        <a href="product.html?id=airjordan13">
+          <img src="images/air jordan 13 flint 2026.jpg" alt="Air Jordan 13">
+        </a>
+        <h3>Air Jordan 13 Flint 2026</h3>
+        <p>UGX 350,000</p>
+        <button onclick="addToCart(
+          'Air Jordan 13 Flint 2026',
+          350000,
+          'images/air jordan 13 flint 2026.jpg'
+        )">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- HOODIE -->
+      <div class="product-card" data-category="clothing">
+        <a href="product.html?id=hoodie">
+          <img src="images/hoodie.jpg" alt="hoodie">
+        </a>
+        <h3>Classic Hoodie</h3>
+        <p>UGX 150,000</p>
+        <button onclick="addToCart(
+          'Classic Hoodie',
+          150000,
+          'images/hoodie.jpg'
+        )">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 Jaxon Fashion. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

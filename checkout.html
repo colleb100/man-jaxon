@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout | Jaxon Fashion</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+<h2>Checkout</h2>
+
+<div class="checkout-container">
+
+  <!-- CUSTOMER DETAILS -->
+  <div class="checkout-form">
+    <h3>Billing Details</h3>
+
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="text" placeholder="Phone Number" required>
+    <input type="text" placeholder="Address" required>
+
+    <select>
+      <option>Uganda</option>
+      <option>International</option>
+    </select>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+    <h3>Payment Method</h3>
+
+<label>
+  <input type="radio" name="payment" checked>
+  Mobile Money (MTN / Airtel)
+  <input type="text" placeholder="Mobile Money Number">
+</label><br>
+
+<label>
+  <input type="radio" name="payment">
+  Card / PayPal (International)
+</label>
+
+<a href="contact.html">Contact</a>
+
+
+  </div>
+
+  <!-- ORDER SUMMARY -->
+  <div class="checkout-summary">
+    <h3>Your Order</h3>
+    <div id="checkout-items"></div>
+    <h4 id="checkout-total"></h4>
+  </div>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
